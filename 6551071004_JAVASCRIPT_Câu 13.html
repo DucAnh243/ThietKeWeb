@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+           
+        function nguyenTo(num){
+                var ngTo=true;
+            if(num<=1){
+                ngTo=false;
+            }
+            else{
+                for(var i=2;i<=Math.sqrt(num);i++){
+                    if(num%i==0) {
+                        ngTo=false;
+                        break;
+                }
+            }}
+            return ngTo;
+        }
+            var num=parseInt(prompt("Nhập số nguyên dương: "));
+            document.write("Số nguyên tố nhỏ hơn " + num + " là: ");
+            for(var i=2;i<num;i++){
+                if(nguyenTo(i)){
+                    document.write(i+" ");
+                } 
+            }
+        </script>
+    </head>
+</html>

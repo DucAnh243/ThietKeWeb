@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function user(Name,Age){
+                this.Name=Name;
+                this.Age=Age;
+                this.print=function(){
+                    with(document){
+                        write(" Name: "+this.Name);
+                        write(" Age: "+this.Age);
+                        if(this.Surname)
+                            write(" Surname: "+this.Surname);
+                    }
+                }}
+                var user1=new user("Max","20");
+                document.write("User trước khi thay đỗi:  ");
+                user1.print();
+                user1.Surname="Lee";
+                user1.Age="30";
+                document.write("<br> User sau khi thay đỗi:  ");
+                user1.print();
+
+        
+        </script>
+    </head>
+</html>

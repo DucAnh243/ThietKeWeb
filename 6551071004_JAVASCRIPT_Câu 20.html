@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function checkTime(time){
+                if(time<10)
+                    time="0"+time;
+                return time;}
+            function startTime(){
+                var today=new Date();
+
+                var hours=today.getHours();
+                var minutes=today.getMinutes();
+                var seconds=today.getSeconds();
+                minutes=checkTime(minutes);
+                seconds=checkTime(seconds);
+
+                var date=today.getDate();
+                var month=today.getMonth()+1;
+                var year=today.getFullYear();
+                date=checkTime(date);
+                month=checkTime(month);
+
+                window.alert("Ngày: "+date+"/"+month+"/"+year +" Giờ: "+hours+":"+minutes+":"+seconds);
+
+            }
+            startTime();
+            </script>
+    </head>
+
+</html>

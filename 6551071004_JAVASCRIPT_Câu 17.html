@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function thapPhan(nhiPhan){
+                var thapPhan=0;
+                var n=nhiPhan.length;
+                for(var i=0;i<n;i++){
+                    var bit=parseInt(nhiPhan[n-i-1],10);
+                    if(bit===1)
+                        thapPhan+=Math.pow(2,i);
+                }
+                return thapPhan;
+            }
+            var num=prompt("Nhập số nhị phân: ");
+            document.write("Số thập phân: "+thapPhan(num));
+        </script>
+    </head>
+
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function tien(tienGoc,laiSuat,soNam){
+                var tienT;
+                tienT=tienGoc*((laiSuat/100)*soNam);
+                return tienT;
+            }
+            var tienGoc=parseInt(prompt("Nhập số tiền gốc: "));
+            var laiSuat=parseInt(prompt("Nhập lãi suất: "));
+            var soNam=parseInt(prompt("Nhập số năm: "));
+
+            document.write("Số tiền tổng: "+tien(tienGoc,laiSuat,soNam));
+        </script>
+    </head>
+
+</html>

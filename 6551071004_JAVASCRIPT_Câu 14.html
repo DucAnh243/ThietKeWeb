@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function person(Name, NumberID, Gender){
+                this.Name=Name;
+                this.NumberID=NumberID;
+                this.Gender=Gender;
+                this.print=function(){
+                    with(document){
+                        write("Name: " + this.Name +"<br>"); 
+                        write("Number ID: "+ this.NumberID +"<br>");
+                        write("Gender: "+ this.Gender);
+                }
+                }}
+            var person1=new person("Duc Anh", "6551071004", "Nam");
+            person1.print();
+        </script>
+
+    </head>
+</html>

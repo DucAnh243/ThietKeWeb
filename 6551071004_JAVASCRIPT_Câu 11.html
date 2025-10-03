@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function reverseNum(n){
+                n=n+"";
+                return n.split("").reverse().join("");
+            }
+            var num=parseInt(prompt("Nhập số nguyên dương"));
+            
+            window.alert("Số ban đầu: " + num + " Số đã đảo ngược: " + reverseNum(num));
+        </script>
+    </head>
+</html>
